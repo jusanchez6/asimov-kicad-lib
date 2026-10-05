@@ -127,3 +127,10 @@ Después, en el esquemático: *Tools → Update Symbols from Library*, y en el P
 
 Logos y gráficos propios de un producto (no de ASIMOV) se quedan en una librería local
 del proyecto, no aquí.
+
+---
+
+## Contribuir
+
+Agregar o editar partes tiene reglas propias (sobre todo: no cambiar símbolos ni
+footprints que ya están en placas fabricadas). Ver [CONTRIBUTING.md](CONTRIBUTING.md).
