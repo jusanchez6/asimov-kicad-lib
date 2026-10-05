@@ -1879,6 +1879,24 @@
 				)
 			)
 			(pin passive line
+				(at -7.62 2.54 0)
+				(length 5.08)
+				(name "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
 				(at -7.62 0 0)
 				(length 5.08)
 				(name "2"
@@ -1914,28 +1932,8 @@
 					)
 				)
 			)
-		)
-		(symbol "B4B-XH-A_LF__SN__1_0"
 			(pin passive line
 				(at -7.62 -5.08 0)
-				(length 5.08)
-				(name "1"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -7.62 2.54 0)
 				(length 5.08)
 				(name "4"
 					(effects
