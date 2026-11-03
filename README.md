@@ -45,6 +45,10 @@ número de parte (`AOD4184A`, `SY8205FCC`, `B4B-XH-A_LF__SN_`).
 
 - **Pasivos en 0805** salvo que el valor no exista en 0805 (capacidades ≥47 µF,
   shunts de potencia). La excepción queda en el nombre.
+- **Excepción por stock del taller:** las partes que ya se compraron en otro
+  encapsulado (0402, 0603) entran a la librería con su código LCSC real, para poder
+  usar el inventario sin comprar de nuevo (p. ej. `R_10K_0402`, `C_100nF_50V_X7R_0603`).
+  Para diseños nuevos que se vayan a mandar a ensamblar, sigue mandando la regla del 0805.
 - **La parte más barata por precio unitario en LCSC** (precio a 100 unidades), con
   stock en LCSC ≥20 000 unidades en el momento de elegirla. Resistencias ±1 %,
   cerámicos X5R/X7R (C0G en capacidades de pF).
