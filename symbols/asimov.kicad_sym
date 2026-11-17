@@ -340,7 +340,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/33adf36a71e298ca40968a589cb6db3a.pdf"
 			(at 2.54 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -373,7 +373,18 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C6186"
+		(property "LCSC Part" "C347222"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UMW"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3332,7 +3343,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C14663.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09fe2daf22580a99fa7fea93ccb20fb7.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3343,7 +3354,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor ceramico 100nF 50V X7R ±10% 0603"
+		(property "Description" "Capacitor ceramico 100nF 50V X7R 0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3354,7 +3365,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "0603B104K500NT"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3365,7 +3376,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
+		(property "LCSC Part" "C30926"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3376,7 +3387,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "FH"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4648,7 +4659,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C15849.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09fe2daf22580a99fa7fea93ccb20fb7.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4659,7 +4670,7 @@
 				)
 			)
 		)
-		(property "Description" "Capacitor ceramico 1uF 50V X5R ±10% 0603"
+		(property "Description" "Capacitor ceramico 1uF 50V X5R 0603"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4670,7 +4681,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A105KB8NNNC"
+		(property "MPN" "0603X105K500NT"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4681,7 +4692,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C15849"
+		(property "LCSC Part" "C157684"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4692,7 +4703,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "FH"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14144,7 +14155,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25744.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/106fb934f95f063b695dad1b31b1eab8.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14166,7 +14177,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1002TCE"
+		(property "MPN" "FRC0402F1002TS"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14177,7 +14188,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25744"
+		(property "LCSC Part" "C2906861"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14188,7 +14199,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" "FOJAN"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16797,7 +16808,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C852909.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3bb3f9b94f3bcc877b2aad8b4e0eb075.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16808,7 +16819,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistencia pelicula delgada 73.2kΩ ±0.1% 25ppm 62.5mW 0402"
+		(property "Description" "Resistencia 73.2kΩ ±1% 62.5mW 0402"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16819,7 +16830,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0402BRD0773K2L"
+		(property "MPN" "RMC040273.2K1%N"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16830,7 +16841,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C852909"
+		(property "LCSC Part" "C269405"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16841,7 +16852,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "TyoHM"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21731,7 +21742,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C114586.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/40b65f6fea0587c0483bbbd4496835fd.pdf"
 			(at 2.54 -9.525 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21743,7 +21754,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "LED RGB direccionable 5050 con controlador integrado, VDD 3,7-5,3 V, datos de un hilo (NZR). Pines: 1 VDD, 2 DOUT, 3 VSS, 4 DIN"
+		(property "Description" "LED RGB direccionable 5050 (compatible WS2812B), VDD 3.5-5.5 V, datos de un hilo (NZR). Pines: 1 VDD, 2 DOUT, 3 VSS, 4 DIN"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21776,7 +21787,7 @@
 				)
 			)
 		)
-		(property "MPN" "WS2812B-B/W"
+		(property "MPN" "XL-5050RGBC-2812B"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21787,7 +21798,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Worldsemi"
+		(property "Manufacturer" "XINGLIGHT"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21798,7 +21809,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C114586"
+		(property "LCSC Part" "C2843785"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24627,6 +24638,236 @@
 					(effects
 						(font
 							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "AHT20-F"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AHT20-F"
+			(at 0 8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "asimov:SENSOR-SMD-6_AHT20"
+			(at 0 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/196155012496549539e1914e22dfee26.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Sensor de temperatura (±0.3 °C) y humedad (±2 %RH) I2C, direccion 0x38, VDD 2.2-5.5 V, DFN-6 3x3mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AHT20-F"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Aosong"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C3012622"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "temperatura humedad sensor I2C Aosong AHT20"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "AHT20-F_0_1"
+			(rectangle
+				(start -7.62 5.08)
+				(end 7.62 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "AHT20-F_1_1"
+			(pin power_in line
+				(at 0 7.62 270)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -10.16 1.27 0)
+				(length 2.54)
+				(name "SDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -1.27 0)
+				(length 2.54)
+				(name "SCL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 7.62 0 180)
+				(length 2.54)
+				(hide yes)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 7.62 0 180)
+				(length 2.54)
+				(hide yes)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
 						)
 					)
 				)
