@@ -570,7 +570,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/33adf36a71e298ca40968a589cb6db3a.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121508_Advanced-Monolithic-Systems-AMS1117-3-3_C6186.pdf"
 			(at 2.54 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -603,7 +603,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C347222"
+		(property "LCSC Part" "C6186"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -614,7 +614,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UMW"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "AMS1117-3.3"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C347222"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Advanced Monolithic Systems"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2915,7 +2948,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2310171613_hongjiacheng-BAT54S_C7420333.pdf"
 			(at -3.048 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2948,7 +2981,51 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C545549"
+		(property "LCSC Part" "C7420333"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "Preferred"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hongjiacheng"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "BAT54S"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C545549"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3272,7 +3349,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407250951_Nexperia-BAV99-215_C2500.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3294,7 +3371,7 @@
 				)
 			)
 		)
-		(property "MPN" "BAV99"
+		(property "MPN" "BAV99,215"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3305,7 +3382,51 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C916421"
+		(property "LCSC Part" "C2500"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "BAV99"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C916421"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4178,7 +4299,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09fe2daf22580a99fa7fea93ccb20fb7.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4200,7 +4321,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603B104K500NT"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4211,7 +4332,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C30926"
+		(property "LCSC Part" "C14663"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4222,7 +4343,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "0603B104K500NT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C30926"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4366,7 +4520,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09fe2daf22580a99fa7fea93ccb20fb7.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0805KRX7R9BB104_C49678.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4388,7 +4542,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104K500NT"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4399,7 +4553,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C38141"
+		(property "LCSC Part" "C49678"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4410,7 +4564,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "0805B104K500NT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C38141"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4554,7 +4741,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C2941926.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0402CG101J500NT_C1546.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4576,7 +4763,7 @@
 				)
 			)
 		)
-		(property "MPN" "GCM1555C1H101FA16D"
+		(property "MPN" "0402CG101J500NT"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4587,7 +4774,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2941926"
+		(property "LCSC Part" "C1546"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4598,7 +4785,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "GCM1555C1H101FA16D"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C2941926"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH(Guangdong Fenghua Advanced Tech)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4742,7 +4962,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/71a9f8eccc4da164324d4a716182c5e3.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21C101JBANNNC_C1790.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4764,7 +4984,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0805COG101J500BT"
+		(property "MPN" "CL21C101JBANNNC"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4775,7 +4995,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C376859"
+		(property "LCSC Part" "C1790"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4786,7 +5006,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CCTC"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "TCC0805COG101J500BT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C376859"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5306,7 +5559,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3025399970486160f9625970e5fd5973.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A106KAYNNNE_C15850.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5328,7 +5581,7 @@
 				)
 			)
 		)
-		(property "MPN" "HGC0805R5106K250NSLJ"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5339,7 +5592,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C19103847"
+		(property "LCSC Part" "C15850"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5350,7 +5603,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Chinocera"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "HGC0805R5106K250NSLJ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C19103847"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5494,7 +5780,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09fe2daf22580a99fa7fea93ccb20fb7.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5516,7 +5802,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603X105K500NT"
+		(property "MPN" "CL10A105KB8NNNC"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5527,7 +5813,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C157684"
+		(property "LCSC Part" "C15849"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5538,7 +5824,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "0603X105K500NT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C157684"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5682,7 +6001,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/09fe2daf22580a99fa7fea93ccb20fb7.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21B105KBFNNNE_C28323.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5704,7 +6023,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B105M500NT"
+		(property "MPN" "CL21B105KBFNNNE"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5715,7 +6034,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2913555"
+		(property "LCSC Part" "C28323"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5726,7 +6045,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "0805B105M500NT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C2913555"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5870,7 +6222,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3025399970486160f9625970e5fd5973.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5892,7 +6244,7 @@
 				)
 			)
 		)
-		(property "MPN" "HGC0805R5226K100NSLJ"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5903,7 +6255,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C7432777"
+		(property "LCSC Part" "C45783"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5914,7 +6266,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Chinocera"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "HGC0805R5226K100NSLJ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C7432777"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6058,7 +6443,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f608324e16dc58a8d3bf770f2f4184bc.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6080,7 +6465,7 @@
 				)
 			)
 		)
-		(property "MPN" "HGC0805R5226M250NSLJ"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6091,7 +6476,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C33546009"
+		(property "LCSC Part" "C45783"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6102,7 +6487,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Chinocera"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "HGC0805R5226M250NSLJ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C33546009"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13583,7 +14001,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8ecd002996c0201a2e8aeb924ff33481.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151820_Hubei-KENTO-Elec-KT-0805G_C2297.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13605,7 +14023,7 @@
 				)
 			)
 		)
-		(property "MPN" "GL0805UG01"
+		(property "MPN" "KT-0805G"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13616,7 +14034,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C51933308"
+		(property "LCSC Part" "C2297"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13627,7 +14045,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Guiguang light"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "GL0805UG01"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C51933308"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13784,7 +14235,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/9ef332ca9c49d4fd2607dabb17ab11dc.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2409272203_Foshan-NationStar-Optoelectronics-NCD0805R1_C84256.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13806,7 +14257,7 @@
 				)
 			)
 		)
-		(property "MPN" "TZ-P2-0805RTCS2-0.8T"
+		(property "MPN" "NCD0805R1"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13817,7 +14268,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C688884"
+		(property "LCSC Part" "C84256"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13828,7 +14279,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TUOZHAN"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "TZ-P2-0805RTCS2-0.8T"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C688884"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14393,7 +14877,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2207041900_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--MMBT3904-RANGE-100-300_C20526.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14438,7 +14922,7 @@
 				)
 			)
 		)
-		(property "MPN" "MMBT3904"
+		(property "MPN" "MMBT3904(RANGE:100-300)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14449,7 +14933,51 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C181119"
+		(property "LCSC Part" "C20526"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Changjiang Electronics Tech (CJ)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "MMBT3904"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C181119"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16052,7 +16580,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/106fb934f95f063b695dad1b31b1eab8.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205312316_UNI-ROYAL-Uniroyal-Elec-0805W8F1003T5E_C149504.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16074,7 +16602,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805F1003TS"
+		(property "MPN" "0805W8F1003T5E"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16085,7 +16613,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2907217"
+		(property "LCSC Part" "C149504"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16096,7 +16624,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "FRC0805F1003TS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C2907217"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16496,7 +17057,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3f2d23b1f3560029d83dde297c20b2a3.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0805W8F1000T5E_C17408.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16518,7 +17079,7 @@
 				)
 			)
 		)
-		(property "MPN" "HRC0805F1000FNTN"
+		(property "MPN" "0805W8F1000T5E"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16529,7 +17090,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C54921093"
+		(property "LCSC Part" "C17408"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16540,7 +17101,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HWA CHN"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "HRC0805F1000FNTN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C54921093"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16718,7 +17312,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/106fb934f95f063b695dad1b31b1eab8.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16740,7 +17334,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0402F1002TS"
+		(property "MPN" "0402WGF1002TCE"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16751,7 +17345,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2906861"
+		(property "LCSC Part" "C25744"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16762,7 +17356,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "FRC0402F1002TS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C2906861"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16940,7 +17567,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3f2d23b1f3560029d83dde297c20b2a3.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0805W8F1002T5E_C17414.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16962,7 +17589,7 @@
 				)
 			)
 		)
-		(property "MPN" "HRC0805F1002FNTN"
+		(property "MPN" "0805W8F1002T5E"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16973,7 +17600,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C54921094"
+		(property "LCSC Part" "C17414"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16984,7 +17611,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HWA CHN"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "HRC0805F1002FNTN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C54921094"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17162,7 +17822,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3f2d23b1f3560029d83dde297c20b2a3.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311800_UNI-ROYAL-Uniroyal-Elec-0805W8F1001T5E_C17513.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17184,7 +17844,7 @@
 				)
 			)
 		)
-		(property "MPN" "HRC0805F1001FNTN"
+		(property "MPN" "0805W8F1001T5E"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17195,7 +17855,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C54921120"
+		(property "LCSC Part" "C17513"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17206,7 +17866,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HWA CHN"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "HRC0805F1001FNTN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C54921120"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17384,7 +18077,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3f2d23b1f3560029d83dde297c20b2a3.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010200_UNI-ROYAL-Uniroyal-Elec-0805W8F2201T5E_C17520.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17406,7 +18099,7 @@
 				)
 			)
 		)
-		(property "MPN" "HRC0805F2201FNTN"
+		(property "MPN" "0805W8F2201T5E"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17417,7 +18110,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C54921153"
+		(property "LCSC Part" "C17520"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17428,7 +18121,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HWA CHN"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "HRC0805F2201FNTN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C54921153"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17606,7 +18332,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/1fdbe8489cfdbe4917930f5e1bb150ed.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0805W8F2002T5E_C4328.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17628,7 +18354,7 @@
 				)
 			)
 		)
-		(property "MPN" "RS-05K2002FT"
+		(property "MPN" "0805W8F2002T5E"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17639,7 +18365,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C136576"
+		(property "LCSC Part" "C4328"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17650,7 +18376,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "RS-05K2002FT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C136576"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18050,7 +18809,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3f2d23b1f3560029d83dde297c20b2a3.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010200_UNI-ROYAL-Uniroyal-Elec-0805W8F2200T5E_C17557.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18072,7 +18831,7 @@
 				)
 			)
 		)
-		(property "MPN" "HRC0805F2200FNTN"
+		(property "MPN" "0805W8F2200T5E"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18083,7 +18842,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C54921143"
+		(property "LCSC Part" "C17557"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18094,7 +18853,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HWA CHN"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "HRC0805F2200FNTN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C54921143"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18494,7 +19286,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/106fb934f95f063b695dad1b31b1eab8.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010200_UNI-ROYAL-Uniroyal-Elec-0805W8F2700T5E_C17590.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18516,7 +19308,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805F2700TS"
+		(property "MPN" "0805W8F2700T5E"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18527,7 +19319,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2933389"
+		(property "LCSC Part" "C17590"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18538,7 +19330,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN"
+		(property "JLCPCB" "Preferred"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "FRC0805F2700TS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C2933389"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18716,7 +19541,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/3f2d23b1f3560029d83dde297c20b2a3.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010200_UNI-ROYAL-Uniroyal-Elec-0805W8F4701T5E_C17673.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18738,7 +19563,7 @@
 				)
 			)
 		)
-		(property "MPN" "HRC0805F4701FNTN"
+		(property "MPN" "0805W8F4701T5E"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18749,7 +19574,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C54921203"
+		(property "LCSC Part" "C17673"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18760,7 +19585,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HWA CHN"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "HRC0805F4701FNTN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C54921203"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18938,7 +19796,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/106fb934f95f063b695dad1b31b1eab8.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010200_UNI-ROYAL-Uniroyal-Elec-0805W8F5102T5E_C17737.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18960,7 +19818,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805F5102TS"
+		(property "MPN" "0805W8F5102T5E"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18971,7 +19829,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2933461"
+		(property "LCSC Part" "C17737"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18982,7 +19840,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "FRC0805F5102TS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C2933461"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20321,7 +21212,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C266595.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810161212_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--SS8550-Y2-RANGE-200-350_C8542.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20366,7 +21257,7 @@
 				)
 			)
 		)
-		(property "MPN" "SS8550"
+		(property "MPN" "SS8550 Y2(RANGE:200-350)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20377,7 +21268,51 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C266595"
+		(property "LCSC Part" "C8542"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Changjiang Electronics Tech (CJ)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "SS8550"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C266595"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20755,7 +21690,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312280935_hongjiacheng-SMBJ16A_C19077571.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20789,7 +21724,51 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C151254"
+		(property "LCSC Part" "C19077571"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "Preferred"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hongjiacheng"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "SMBJ16A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C151254"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26222,7 +27201,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/10b101aabc31b8d52f24ab595abb1b9f.pdf?productCode=C2907271"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0805W8F5601T5E_C4382.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26244,7 +27223,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805F5601TS"
+		(property "MPN" "0805W8F5601T5E"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26255,7 +27234,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2907271"
+		(property "LCSC Part" "C4382"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26266,7 +27245,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "FRC0805F5601TS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C2907271"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26446,7 +27458,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C94121"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21B102KBCNNNC_C46653.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26468,7 +27480,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0805KRX7R9BB102"
+		(property "MPN" "CL21B102KBCNNNC"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26479,7 +27491,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C94121"
+		(property "LCSC Part" "C46653"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26490,7 +27502,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "CC0805KRX7R9BB102"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C94121"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26634,7 +27679,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C107131"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21B224KBFNNNE_C5378.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26656,7 +27701,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0805KKX7R9BB224"
+		(property "MPN" "CL21B224KBFNNNE"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26667,7 +27712,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C107131"
+		(property "LCSC Part" "C5378"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26678,7 +27723,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "JLCPCB" "Basic"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "CC0805KKX7R9BB224"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C107131"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28056,7 +29134,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2407291901_MDD-Microdiode-Semiconductor-SMBJ26A_C123820.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312280935_hongjiacheng-SMBJ26A_C19077580.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28090,7 +29168,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C123820"
+		(property "LCSC Part" "C19077580"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28101,7 +29179,40 @@
 				)
 			)
 		)
-		(property "Manufacturer" "MDD"
+		(property "JLCPCB" "Preferred"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN Taller" "SMBJ26A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Taller" "C123820"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hongjiacheng"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

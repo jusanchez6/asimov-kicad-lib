@@ -49,9 +49,13 @@ número de parte (`AOD4184A`, `SY8205FCC`, `B4B-XH-A_LF__SN_`).
   encapsulado (0402, 0603) entran a la librería con su código LCSC real, para poder
   usar el inventario sin comprar de nuevo (p. ej. `R_10K_0402`, `C_100nF_50V_X7R_0603`).
   Para diseños nuevos que se vayan a mandar a ensamblar, sigue mandando la regla del 0805.
-- **La parte más barata por precio unitario en LCSC** (precio a 100 unidades), con
-  stock en LCSC ≥20 000 unidades en el momento de elegirla. Resistencias ±1 %,
-  cerámicos X5R/X7R (C0G en capacidades de pF).
+- **Primero, una parte Basic o Preferred de JLCPCB** con el mismo valor y encapsulado, igual o
+  mayor tensión y dieléctrico igual o mejor. JLCPCB cobra ~3 USD por cada parte *Extended*
+  distinta en el PCBA, y las Basic y Preferred no tienen ese cargo. Catálogo de referencia:
+  [CDFER/JLCPCB-Kicad-Library](https://github.com/CDFER/JLCPCB-Kicad-Library).
+- **Si no hay Basic ni Preferred, la parte más barata por precio unitario en LCSC** (precio a
+  100 unidades), con stock en LCSC ≥20 000 unidades en el momento de elegirla.
+- Resistencias ±1 %, cerámicos X5R/X7R (C0G en capacidades de pF).
 
 ### 4. Tensión de los cerámicos
 
@@ -66,10 +70,19 @@ Si la parte más barata ya es de ≥25 V, hay un solo símbolo.
 
 `Value`, `Footprint`, `Datasheet`, `Description`, `MPN`, `Manufacturer`, `LCSC Part`.
 
+Campos del PCBA y del taller (en las partes que pasaron a una Basic o Preferred):
+
+| Campo | Qué guarda |
+|---|---|
+| `LCSC Part`, `MPN`, `Manufacturer`, `Datasheet` | La parte que monta JLCPCB |
+| `JLCPCB` | `Basic` o `Preferred`. Sin el campo, la parte es *Extended* |
+| `LCSC Taller`, `MPN Taller` | La parte que ya se compró para el taller. Mismo valor, encapsulado y huella: se suelda a mano sin cambiar nada |
+
 ### 6. Partes en placas fabricadas
 
 Un símbolo que ya se usó en una placa fabricada **no se modifica**: si cambia el
-footprint o la parte, se crea un símbolo nuevo. El historial de git de esta librería
+footprint o la parte, se crea un símbolo nuevo. Excepción: pasar a una Basic o Preferred
+intercambiable (mismo valor, encapsulado y huella). La parte anterior queda en `LCSC Taller`. El historial de git de esta librería
 tiene que poder reconstruir cualquier BOM pasada.
 
 ---
