@@ -435,7 +435,7 @@
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/lib/3dmodels/asimov.3dshapes/TO-263-7_8PIN-L10.2-W10.4-H4.6-P1.27-LS14.4-B.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz -3 0 4.5)
 		)
 		(scale
 			(xyz 1 1 1)
