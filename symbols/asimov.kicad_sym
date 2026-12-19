@@ -10201,7 +10201,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal"
+		(property "Footprint" "asimov:DB128H-5.08-2P"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10349,7 +10349,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-03_1x03_P5.08mm_Horizontal"
+		(property "Footprint" "asimov:DB128H-5.08-3P"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

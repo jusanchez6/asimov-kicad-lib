@@ -72,4 +72,6 @@
   (fp_line (start -9.0 12.75) (end -9.0 12.0) (layer F.SilkS) (width 0.2))
   (fp_arc (start -10.05 -5.26) (end -10.0 -5.26) (angle 180.0) (layer F.SilkS) (width 0.1))
   (fp_arc (start -10.05 -5.26) (end -10.1 -5.26) (angle 180.0) (layer F.SilkS) (width 0.1))
+  (model "${KIPRJMOD}/lib/3dmodels/asimov.3dshapes/ESP32-WROOM-32E-N8_KiCad.step"
+    (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )
